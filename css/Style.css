@@ -1,0 +1,59 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    display: flex;
+    justify-content: center;
+    padding: 40px;
+}
+
+.contenedor {
+    display: grid;
+    grid-template-columns: repeat(4, 150px);
+    grid-template-rows: repeat(3, 150px);
+    gap: 20px;
+}
+
+.texto {
+    grid-column: 1 / 3;
+    grid-row: 1 / 3;
+    background: #0f2538;
+    color: white;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+.texto h1 {
+    font-size: 48px;
+    margin: 0 0 20px;
+    font-weight: 300;
+}
+
+.texto p {
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.circulo {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 50px;
+    color: white;
+}
+
+.amarillo {
+    background: #e6a73c;
+}
+
+.gris {
+    background: #d9e1ea;
+    color: white;
+}
+
+.azul {
+    background: #0f2538;
+}
